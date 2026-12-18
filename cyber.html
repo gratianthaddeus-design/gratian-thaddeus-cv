@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Gratian Thaddeus - Cybersecurity, Digital Forensics and ICT Portfolio">
+
+    <title>Gratian Thaddeus | Cybersecurity Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">GT<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="tag">CYBERSECURITY | ICT | DIGITAL FORENSICS</p>
+
+            <h1>Hello, I'm <span>Gratian Thaddeus.</span></h1>
+
+            <h2>Aspiring Cybersecurity Professional</h2>
+
+            <p class="intro">
+                I am a Cyber Security and Digital Forensics student
+                passionate about technology, system security,
+                ethical hacking and building practical digital solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-button primary">Explore My Work</a>
+                <a href="#contact" class="btn-button secondary">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-placeholder">
+                <img class="profile-placeholder" src="IMAGES PORTFOLIO/WhatsApp Image 2026-12-07 at 08.19.57.jpeg" alt="Profile Picture">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <p class="tag">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+
+        <p>
+            I am currently pursuing a Bachelor of Science in
+            Cyber Security and Digital Forensics at Victoria University.
+            I am interested in understanding how systems work,
+            identifying security vulnerabilities and developing
+            solutions that improve digital security.
+        </p>
+
+        <p>
+            My learning journey involves programming, networking,
+            Linux, web development, security operations and
+            digital forensics.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <p class="tag">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Networking</div>
+            <div class="skill">Cybersecurity</div>
+            <div class="skill">Digital Forensics</div>
+            <div class="skill">Database Management</div>
+            <div class="skill">SIEM & Security Monitoring</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <p class="tag">MY PRACTICAL WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A web-based application concept for managing
+                    student information using PHP and MySQL.
+                </p>
+                <span>HTML | PHP | MySQL</span>
+            </article>
+
+            <article class="project-card">
+                <h3>Loan Installment Management System</h3>
+                <p>
+                    A microfinance application concept for tracking
+                    daily loan installments, payments and outstanding balances.
+                </p>
+                <span>Web Development | Database</span>
+            </article>
+
+            <article class="project-card">
+                <h3>Cybersecurity Learning Lab</h3>
+                <p>
+                    Practical learning exercises involving Linux,
+                    networking, system security and security tools.
+                </p>
+                <span>Linux | Networking | Security</span>
+            </article>
+            
+             <article class="project-card">
+                <h3>Merit Credit Microfinance</h3>
+                <p>
+                    Practical experience in microfinance operations, loan appraisal,
+                    credit risk assessment, customer verification, loan monitoring
+                    and recovery processes at Merit Credit Microfinance.
+                </p>
+                <span>Credit Risk | Loan Appraisal | Microfinance Operations</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <p class="tag">LET'S CONNECT</p>
+        <h2>Contact <span>Me</span></h2>
+
+        <p>Have a project, opportunity or professional enquiry?</p>
+
+        <form id="contact-form">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your email address"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" id="submit-btn">
+                Send Message
+            </button>
+
+            <p id="form-status" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Gratian Thaddeus. All rights reserved.</p>
+        <p>Built with HTML, CSS, JavaScript and Supabase.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
